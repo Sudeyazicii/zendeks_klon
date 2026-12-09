@@ -34,7 +34,7 @@ gem "bootsnap", require: false
 gem "image_processing", ">= 1.2"
 
 # Production PostgreSQL driver (Render)
-gem "pg", "~> 1.5", group: :production
+gem "pg", "~> 1.7", group: :production
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
